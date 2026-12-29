@@ -1,0 +1,6 @@
+0x005a2210 ?Find@ValueMap_0085dfc0@@QAE?AUIterator_0085dfc0@@ABI@Z
+0x0085dd90 ?Get@ValueMap_0085dfc0@@QAEAAPAVValue_0085dfc0@@ABH@Z
+0x0085de20 ?Erase@ValueMap_0085dfc0@@QAEIABH@Z
+0x00860bb0 ?Load@Cache_0085dfc0@@QAE_NPAVKey_0085dfc0@@AAPAVValue_0085dfc0@@PAH@Z
+0x00860bd0 ?Unload@Cache_0085dfc0@@QAEXAAPAVValue_0085dfc0@@@Z
+0x0085dfc0 ?Draw@Cache_0085dfc0@@QAE_NPAVKey_0085dfc0@@H@Z

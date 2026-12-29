@@ -1,0 +1,2 @@
+0x00880920 ?RemoveCopy_00880bc0@@YA?AUIterator_00880bc0@@U1@00ABHUTag_00880bc0@@@Z
+0x00880bc0 ?Remove_00880bc0@@YA?AUIterator_00880bc0@@U1@0ABH@Z

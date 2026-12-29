@@ -1,0 +1,2 @@
+0x00626fa0 ?GetDirection@Camera_006271a0@@AAE?AUVector_006271a0@@MH@Z
+0x006271a0 ?GetHeading@Camera_006271a0@@QAEMM@Z

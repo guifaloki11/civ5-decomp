@@ -1,0 +1,5 @@
+0x0045dc20 ?TryFreeSmallObject_0040d050@@YA_NPAX@Z
+0x00939678 __imp__free
+0x00939878 __imp__strncpy
+0x00939670 __imp___strnicmp
+0x0040d050 ?Remove@List_0040d050@@QAEXABUName_0040d050@@@Z

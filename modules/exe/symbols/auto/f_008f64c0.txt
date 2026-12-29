@@ -1,0 +1,8 @@
+0x00915270 ?Report_008f64c0@@YAXHHPBDH0ZZ
+0x008f64c0 ?ReportLastError_008f64c0@@YAXPBDH0@Z
+0x009393e0 __imp__GetLastError@0
+0x009393e4 __imp__FormatMessageA@28
+0x00939384 __imp__LocalFree@4
+0x009fbd6c ??_C@_0BE@PCJDGOLI@unknown?5win32?5error?$AA@
+0x009fbe04 ??_C@_0CE@PABEMAFD@?$CFs?5failed?5with?5error?5?$CC?$CFs?$CC?5at?5?$CFs?$CI@
+0x009fc114 ??_C@_0BM@BGLDPNEC@?4?4?2win32_granny_windows?4cpp?$AA@

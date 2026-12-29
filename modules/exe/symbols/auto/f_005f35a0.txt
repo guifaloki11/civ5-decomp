@@ -1,0 +1,5 @@
+0x0045e060 ?FreeString_005f35a0@@YAXPAX@Z
+0x0045e100 ?Delete@CriticalSection_005f35a0@@QAEXXZ
+0x008822d0 ?Clear@HeapArray_005f35a0@@QAEXXZ
+0x0040a730 ?DestroyArray_005f35a0@@YGXPAXIHP8HeapArray_005f35a0@@AEXXZ@Z
+0x005f35a0 ??1Object_005f35a0@@QAE@XZ

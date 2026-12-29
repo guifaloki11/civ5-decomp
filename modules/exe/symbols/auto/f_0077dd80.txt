@@ -1,0 +1,4 @@
+0x0042e410 ??0Channel_0077dd80@@QAE@HHH@Z
+0x0042e1d0 ?SetBlocking@Channel_0077dd80@@QAEH_N@Z
+0x0077cf80 ?Close@Connection_0077dd80@@QAEXXZ
+0x0077dd80 ?Open@Connection_0077dd80@@QAEXHH@Z

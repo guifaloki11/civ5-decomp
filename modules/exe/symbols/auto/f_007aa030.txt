@@ -1,0 +1,6 @@
+0x009393fc __imp__QueryPerformanceCounter@4
+0x00b48818 ?g_iNone_007aa030@@3HA
+0x00422120 ??0Base_007aa030@@QAE@XZ
+0x0079c3e0 ??0Part_007aa030@@QAE@XZ
+0x009a9900 ??_7Object_007aa030@@6B@
+0x007aa030 ??0Object_007aa030@@QAE@XZ

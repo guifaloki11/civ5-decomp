@@ -1,0 +1,4 @@
+0x009a251c ?g_usGreeting_0077e540@@3GB
+0x0042e2b0 ?IsConnected@Channel_0077e540@@QBE_NXZ
+0x0077e1e0 ?FillPacket@Host_0077e540@@QAEXPAUPacket_0077e540@@@Z
+0x0077e540 ?Greet@Host_0077e540@@QAEXXZ

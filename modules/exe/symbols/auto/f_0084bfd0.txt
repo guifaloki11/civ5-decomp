@@ -1,0 +1,6 @@
+0x0083f1a0 ?RemoveId_0084bfd0@@YAXPAX@Z
+0x0045e060 ?FreeBlock_0084bfd0@@YAXPAX@Z
+0x00481360 ?DestroyReferences_0084bfd0@@YAXPAVReference_0084bfd0@@0PAXUTag_0084bfd0@@@Z
+0x00480fe0 ?Clear@Part_0084bfd0@@QAEXXZ
+0x009ca5a8 ??_7Object_0084bfd0@@6B@
+0x0084bfd0 ??1Object_0084bfd0@@UAE@XZ

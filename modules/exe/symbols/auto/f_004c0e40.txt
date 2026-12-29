@@ -1,0 +1,3 @@
+0x00612030 ?Release@Area_004c0e40@@QAEXPAUItem_004c0e40@@@Z
+0x00613660 ?Forget@Area_004c0e40@@QAEXPAUItem_004c0e40@@@Z
+0x004c0e40 ?Clear@Area_004c0e40@@QAEXXZ

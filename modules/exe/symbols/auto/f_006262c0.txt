@@ -1,0 +1,7 @@
+0x00a342a4 _g_aszPathMacros_00625db0
+0x00968e54 ?g_szTerrain_006262c0@@3QBDB
+0x00968d99 ?g_szWeapon_006262c0@@3QBDB
+0x00968d9a ?g_szMaterial_006262c0@@3QBDB
+0x00968e5c ?g_szBaseTerrain_006262c0@@3QBDB
+0x006261c0 ?Replace@AssetPaths_006262c0@@QAEXPBDPAPBD1HPAD@Z
+0x006262c0 ?Expand@AssetPaths_006262c0@@QAEXPBDPAD@Z

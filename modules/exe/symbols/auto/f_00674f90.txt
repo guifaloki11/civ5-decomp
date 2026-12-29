@@ -1,0 +1,4 @@
+0x0086b230 ?Release@Handle_00674f90@@QAEXXZ
+0x006855a0 ?Create@Factory_00674f90@@QAEPAVControl_00674f90@@PBDPAV2@@Z
+0x02c5941c ?g_pkFactory_00674f90@@3PAVFactory_00674f90@@A
+0x00674f90 ?CreateChild@Control_00674f90@@QAEPAV1@PBDUHandle_00674f90@@PAV1@@Z
